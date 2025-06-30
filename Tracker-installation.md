@@ -4,7 +4,7 @@ Following tutorial will show you how to install and configure software on your R
 
 # Step 1: Generate API key in frontend
 
-Create new tracker in Tracker section and copy the generated API key. You will need it in step 4.
+Create new tracker in Tracker section and copy the generated API key. You will need it in **step 4**.
 
 # Step 2: Power on/power off button
 
